@@ -1,3 +1,4 @@
+
 import { Col, Row } from "react-bootstrap";
 import {
   DiJava,
@@ -13,15 +14,14 @@ import {
 } from "react-icons/si";
 
 import { CgCPlusPlus } from "react-icons/cg";
-import { FaFileAlt } from 'react-icons/fa';
+import { FaFileAlt } from "react-icons/fa";
 import React from "react";
 
 function Techstack() {
   return (
     <Row style={{ justifyContent: "center", paddingBottom: "50px" }}>
-
       <Col xs={4} md={2} className="tech-icons">
-        <SiC  />
+        <SiC />
       </Col>
 
       <Col xs={4} md={2} className="tech-icons">
@@ -39,7 +39,7 @@ function Techstack() {
       <Col xs={4} md={2} className="tech-icons">
         <DiMysql />
       </Col>
-      
+
       <Col xs={4} md={2} className="tech-icons">
         <DiJava />
       </Col>
@@ -49,17 +49,16 @@ function Techstack() {
       </Col>
 
       <Col xs={4} md={2} className="tech-icons">
-        <SiSpringboot  />
+        <SiSpringboot />
       </Col>
 
       <Col xs={4} md={2} className="tech-icons">
-        <FaFileAlt   />
+        <FaFileAlt />
       </Col>
 
       <Col xs={4} md={2} className="tech-icons">
-        <SiHibernate  />
+        <SiHibernate />
       </Col>
-      
     </Row>
   );
 }

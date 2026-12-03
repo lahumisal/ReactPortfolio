@@ -1,12 +1,17 @@
+
 import React from "react";
 import { Col, Row } from "react-bootstrap";
+
 import {
-  SiVisualstudiocode,
+  FaSlack,
+  FaWindows,
+  FaCode,
+} from "react-icons/fa";
+
+import {
   SiPostman,
-  SiSlack,
-  SiVercel,
-  SiWindows,
   SiEclipseide,
+  SiVercel,
 } from "react-icons/si";
 
 function Toolstack() {
@@ -14,11 +19,11 @@ function Toolstack() {
     <Row style={{ justifyContent: "center", paddingBottom: "50px" }}>
 
       <Col xs={4} md={2} className="tech-icons">
-        <SiWindows />
+        <FaWindows />
       </Col>
 
       <Col xs={4} md={2} className="tech-icons">
-        <SiVisualstudiocode />
+        <FaCode />
       </Col>
 
       <Col xs={4} md={2} className="tech-icons">
@@ -30,7 +35,7 @@ function Toolstack() {
       </Col>
 
       <Col xs={4} md={2} className="tech-icons">
-        <SiSlack />
+        <FaSlack />
       </Col>
 
       <Col xs={4} md={2} className="tech-icons">
